@@ -5,14 +5,14 @@ import PackageDescription
 
 let package = Package(
     name: "AdiscopeMediaAdMob",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "AdiscopeMediaAdMob",
             targets: ["AdiscopeMediaAdMobTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.11.0"),
+        .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.13.0"),
     ],
     targets: [
         .target(
@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaAdMob",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.6.0/AdiscopeMediaAdMob.zip",
-            checksum: "ce2cdb50978dc30243907de1143d4db0953868bcf1063a64ccc2ef904d2469ae"
+            url: "https://github.com/adiscope/AdiscopeMediaAdMob-SwiftPackageManager/releases/download/5.7.0-rc.1/AdiscopeMediaAdMob.xcframework.zip",
+            checksum: "cb12e2ebaa52c61bc692ab4984932363f0f67fff6934efb571f865a79f29bf14"
         ),
     ]
 )
